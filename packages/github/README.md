@@ -68,4 +68,4 @@ render: '@codegen/typescript'
 | data-dir              | string | no        | Directory within the data branch where documents are stored. Defaults to `'sapphire-cms-data'`.    |
 | output-branch         | string | no        | Branch where Sapphire CMS pushes rendered artifacts and media files. Defaults to `'gh-pages'`.     |
 | output-dir            | string | no        | Directory within the output branch for rendered artifacts. Defaults to the repository root.        |
-| media-dir             | string | no        | Directory within the output branch for managed media files. Defaults to 'sapphire-cms-data/media'. |
+| media-dir             | string | no        | Directory within the output branch for managed media files. Defaults to `'sapphire-cms-data/media'`. |
