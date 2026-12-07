@@ -8,7 +8,7 @@
     "noUnusedLocals": true,
     "declaration": false,
     "declarationMap": false,
-    "emitDeclarationOnly": true,
+    "noEmitOnError": true,
     "experimentalDecorators": true
   }
 }

@@ -1,6 +1,5 @@
 import { defineConfig, globalIgnores } from 'eslint/config';
-import { fixupConfigRules, fixupPluginRules } from '@eslint/compat';
-import typescriptEslint from '@typescript-eslint/eslint-plugin';
+import { fixupConfigRules } from '@eslint/compat';
 import globals from 'globals';
 import tsParser from '@typescript-eslint/parser';
 import path from 'node:path';
@@ -38,7 +37,6 @@ export default defineConfig([
     },
 
     plugins: {
-      '@typescript-eslint': fixupPluginRules(typescriptEslint),
       boundaries,
     },
 

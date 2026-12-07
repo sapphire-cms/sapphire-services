@@ -127,7 +127,7 @@ export class GithubClient {
           content: entry.content,
         });
       } else {
-        // It is delete operation
+        // It is a delete operation
         treeNodes.push({
           path: entry.path,
           mode: '100644',
